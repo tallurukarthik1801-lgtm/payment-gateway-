@@ -22,9 +22,10 @@ void freeList(struct Payment *head);
 struct Payment* createPayment(struct Payment *head) {
     struct Payment *newNode = (struct Payment*)malloc(sizeof(struct Payment));
 
-    if (newNode == NULL) {
-        printf("Memory allocation failed!\n");
+if(new node==null){
+    printf("memory alloction failled!\n")
         return head;
+
     }
 
     printf("Enter Payment ID: ");
@@ -155,7 +156,7 @@ int main() {
         printf("5. Delete Payment\n");
         printf("6. Exit\n");
         printf("Enter choice: ");
-        scanf("%d", &choice);
+        scanf("%d",&choice);
 
         switch (choice) {
             case 1:
